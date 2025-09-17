@@ -8,8 +8,10 @@ app_license = "mit"
 # Apps
 # ------------------
 
-# required_apps = []
-
+required_apps = ["erpnext"]
+override_doctype_class = {
+    "Email Campaign": "my_custom_email.overrides.custom_email_campaign.CustomEmailCampaign"
+}
 # Each item in the list will be shown as an app in the apps page
 # add_to_apps_screen = [
 # 	{
